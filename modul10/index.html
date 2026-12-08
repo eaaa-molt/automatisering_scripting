@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lektion 10 Automatisering</title>
+<title>Modul 10 Automatisering</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -369,8 +369,8 @@ body.pres .plan.pres-cur, body.pres .mods.pres-cur, body.pres .steps3.pres-cur{b
 
 
 <header class="bar">
-  <a class="brand" href="#start"><b>Lektion 10</b><span>Automatisering og Scripting</span></a>
-  <nav class="steps" id="steps" aria-label="Lektionens dele"></nav>
+  <a class="brand" href="#start"><b>Modul 10</b><span>Automatisering og Scripting</span></a>
+  <nav class="steps" id="steps" aria-label="Modulets dele"></nav>
   <i class="prog" id="prog" aria-hidden="true"></i>
 </header>
 
@@ -379,11 +379,11 @@ body.pres .plan.pres-cur, body.pres .mods.pres-cur, body.pres .steps3.pres-cur{b
 <!-- ================= FORSIDE ================= -->
 <section class="page" data-page="start" data-label="Start">
   <div class="slide section front">
-    <span class="eyebrow">Lektion 10 · Automatisering og Scripting</span>
+    <span class="eyebrow">Modul 10 · Automatisering og Scripting</span>
     <h1>Repetition og automatisering</h1>
-    <p class="sub">Alt fra Lektion 1 til 9, samlet i ét script, der kan genbruges.</p>
+    <p class="sub">Alt fra Modul 1 til 9, samlet i ét script, der kan genbruges.</p>
     <div class="row" style="flex:none">
-      <button class="btn primary" type="button" data-go="plan" style="flex:none">Start lektionen</button>
+      <button class="btn primary" type="button" data-go="plan" style="flex:none">Start modulet</button>
     </div>
   </div>
 </section>
@@ -392,12 +392,12 @@ body.pres .plan.pres-cur, body.pres .mods.pres-cur, body.pres .steps3.pres-cur{b
 <section class="page" data-page="plan" data-label="Dagens plan">
   <div class="slide">
     <div class="slide-head"><div class="titles"><h1>Dagens plan</h1><div class="rule"></div>
-      <p class="lead">Fire sprints. Hver sprint repeterer nogle af de tidligere lektioner, og den sidste samler det hele. Klik på en sprint for at gå til den.</p></div></div>
+      <p class="lead">Fire sprints. Hver sprint repeterer nogle af de tidligere moduler, og den sidste samler det hele. Klik på en sprint for at gå til den.</p></div></div>
     <div class="plan">
-      <a href="#sprint1"><span class="n">Sprint 1</span><b>Tekst og logons</b><div class="chips"><span class="chip">Lektion 1</span><span class="chip">Lektion 2</span></div><small>ex1_tekst.py · tekst_vaerktoej</small></a>
-      <a href="#sprint2"><span class="n">Sprint 2</span><b>Filer, CSV og klasser</b><div class="chips"><span class="chip">Lektion 3</span><span class="chip">Lektion 4</span><span class="chip">Lektion 5</span></div><small>ex2_csv.py · csv_vaerktoej</small></a>
-      <a href="#sprint3"><span class="n">Sprint 3</span><b>Active Directory</b><div class="chips"><span class="chip">Lektion 6</span><span class="chip">Lektion 7</span><span class="chip">Lektion 9</span></div><small>ex3_ad.py · ad_vaerktoej (kun læsning)</small></a>
-      <a href="#sprint4"><span class="n">Sprint 4</span><b>Find og kald</b><div class="chips"><span class="chip">Lektion 8</span><span class="chip">det hele</span></div><small>ex4_automatisering.py · alle tre moduler</small></a>
+      <a href="#sprint1"><span class="n">Sprint 1</span><b>Tekst og logons</b><div class="chips"><span class="chip">Modul 1</span><span class="chip">Modul 2</span></div><small>ex1_tekst.py · tekst_vaerktoej</small></a>
+      <a href="#sprint2"><span class="n">Sprint 2</span><b>Filer, CSV og klasser</b><div class="chips"><span class="chip">Modul 3</span><span class="chip">Modul 4</span><span class="chip">Modul 5</span></div><small>ex2_csv.py · csv_vaerktoej</small></a>
+      <a href="#sprint3"><span class="n">Sprint 3</span><b>Active Directory</b><div class="chips"><span class="chip">Modul 6</span><span class="chip">Modul 7</span><span class="chip">Modul 9</span></div><small>ex3_ad.py · ad_vaerktoej (kun læsning)</small></a>
+      <a href="#sprint4"><span class="n">Sprint 4</span><b>Find og kald</b><div class="chips"><span class="chip">Modul 8</span><span class="chip">det hele</span></div><small>ex4_automatisering.py · alle tre moduler</small></a>
     </div>
     <p class="pause">Pause efter Sprint 2</p>
     <div class="panel">
@@ -445,7 +445,7 @@ print(lav_logon(<span>"Bjørn"</span>, <span>"Ågård"</span>))      <span class
   <div class="slide">
     <div class="slide-head">
       <div class="titles"><span class="eyebrow">Sprint 1</span><h1>Tekst og logons</h1>
-        <p class="repeat">Repeterer Lektion 1 (typer, løkker, funktioner) og Lektion 2 (substitution, optælling)</p><div class="rule"></div></div>
+        <p class="repeat">Repeterer Modul 1 (typer, løkker, funktioner) og Modul 2 (substitution, optælling)</p><div class="rule"></div></div>
       <div class="tabs" role="tablist"></div>
     </div>
     <div class="stage" data-stage="forklaring">
@@ -472,7 +472,7 @@ print(lav_logon(<span>"Bjørn"</span>, <span>"Ågård"</span>))      <span class
     <span class="k">return</span> resultat</pre>
           <div class="expl">
             <p><code>.get(tegn, tegn)</code> slår tegnet op. Står det ikke i tabellen, får man tegnet selv tilbage.</p>
-            <p>Det er samme idé som substitutionsnøglen i Lektion 2: hvert tegn byttes efter en fast tabel.</p>
+            <p>Det er samme idé som substitutionsnøglen i Modul 2: hvert tegn byttes efter en fast tabel.</p>
             <p><code>maks=20</code> er en standardværdi. Den bruges, når man ikke selv giver en med.</p>
           </div>
         </div>
@@ -490,7 +490,7 @@ print(lav_logon(<span>"Bjørn"</span>, <span>"Ågård"</span>))      <span class
   <div class="slide">
     <div class="slide-head">
       <div class="titles"><span class="eyebrow">Sprint 2</span><h1>Filer, CSV og klasser</h1>
-        <p class="repeat">Repeterer Lektion 3 (stier, CSV, fejlhåndtering), Lektion 4 (klasser, JSON) og Lektion 5</p><div class="rule"></div></div>
+        <p class="repeat">Repeterer Modul 3 (stier, CSV, fejlhåndtering), Modul 4 (klasser, JSON) og Modul 5</p><div class="rule"></div></div>
       <div class="tabs" role="tablist"></div>
     </div>
     <div class="stage" data-stage="forklaring">
@@ -534,7 +534,7 @@ print(lav_logon(<span>"Bjørn"</span>, <span>"Ågård"</span>))      <span class
   <div class="slide">
     <div class="slide-head">
       <div class="titles"><span class="eyebrow">Sprint 3</span><h1>Active Directory, kun læsning</h1>
-        <p class="repeat">Repeterer Lektion 6 (ADUC), Lektion 7 (forbind, søg, filtre) og Lektion 9 (flag og audit)</p><div class="rule"></div></div>
+        <p class="repeat">Repeterer Modul 6 (ADUC), Modul 7 (forbind, søg, filtre) og Modul 9 (flag og audit)</p><div class="rule"></div></div>
       <div class="tabs" role="tablist"></div>
     </div>
     <div class="stage" data-stage="forklaring">
@@ -567,7 +567,7 @@ print(lav_logon(<span>"Bjørn"</span>, <span>"Ågård"</span>))      <span class
   <div class="slide">
     <div class="slide-head">
       <div class="titles"><span class="eyebrow">Sprint 4</span><h1>Find og kald</h1>
-        <p class="repeat">Repeterer Lektion 8 (opret og slet) og bruger alt fra Lektion 1-9</p><div class="rule"></div></div>
+        <p class="repeat">Repeterer Modul 8 (opret og slet) og bruger alt fra Modul 1-9</p><div class="rule"></div></div>
       <div class="tabs" role="tablist"></div>
     </div>
     <div class="stage" data-stage="forklaring">
@@ -639,9 +639,9 @@ print(hoejeste)    <span class="c"># 12</span></pre>
       <div class="panel">
         <h3>Byggeklodserne</h3>
         <div class="catalog">
-          <div><code>tekst_vaerktoej</code><span>Strenge, løkker, dicts og funktioner (Lektion 1-2)</span></div>
-          <div><code>csv_vaerktoej</code><span>Filer, CSV, JSON, fejlhåndtering og klasser (Lektion 3-5)</span></div>
-          <div><code>ad_vaerktoej</code><span>Forbind, søg, flag, opret og slet (Lektion 6-9)</span></div>
+          <div><code>tekst_vaerktoej</code><span>Strenge, løkker, dicts og funktioner (Modul 1-2)</span></div>
+          <div><code>csv_vaerktoej</code><span>Filer, CSV, JSON, fejlhåndtering og klasser (Modul 3-5)</span></div>
+          <div><code>ad_vaerktoej</code><span>Forbind, søg, flag, opret og slet (Modul 6-9)</span></div>
           <div><code>main()</code><span>Bestemmer rækkefølgen. En ny opgave er en ny main.</span></div>
         </div>
       </div>
@@ -757,7 +757,7 @@ showMod("tekst_vaerktoej");
 const EX={
   sprint1:{fil:"ex1_tekst.py",modul:"tekst_vaerktoej.py",ingen_ad:true,trin:["Brug et færdigt modul","Lister, dicts og løkker","Egen substitutionstabel","Optælling med en dict","Skriv din egen funktion","Kør modulet direkte","Unikke logons","Datoer fra AD","Caesar","Samlet oversigt"],
     plenum:[["Hvorfor skriver vi lav_logon ét sted og importerer den, i stedet for at kopiere koden?","Én regel, ét sted. Rettes reglen, slår det igennem alle steder, der bruger den."],
-            ["Hvilke to personer fik samme logon, og hvad ville AD sige?","Sammenlign med result 68 (entryAlreadyExists) fra Lektion 8."],
+            ["Hvilke to personer fik samme logon, og hvad ville AD sige?","Sammenlign med result 68 (entryAlreadyExists) fra Modul 8."],
             ["Steg kodeord_score, da bogstaver blev til tal? Er kodeordet så stærkt?","Scoren måler tegntyper, ikke hvor let et ord er at gætte."]]},
   sprint2:{fil:"ex2_csv.py",modul:"csv_vaerktoej.py",ingen_ad:true,trin:["Læs CSV-filen","Fejlhåndtering med try og except","Valider rækkerne","Fra dict til objekt","Gem i to CSV-filer","Indstillinger fra JSON","Fejlen som kolonne","Gem og læs som JSON","Sortér brugerne","Dubletter i filen"],
     plenum:[["Hvilke rækker i nye_brugere.csv var ugyldige, og hvorfor?","Fire rækker. Én af dem fejler kun på store og små bogstaver."],
